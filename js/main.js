@@ -89,7 +89,11 @@
       history.append(group);
     }
     history.hidden = !history.children.length;
-    if (!records.length && history.hidden) return;
+    // 保留正式站的區塊與導覽，不公開測試卡片。
+    if (!records.length && history.hidden) {
+      list.append(element("p", "contact-body", "如想了解教練的專業資格與教學經歷，歡迎直接詢問 Toby。"));
+      $("#cert-title").textContent = $("[data-cert-link]").textContent = "證照與學經歷";
+    }
     if (!history.hidden) {
       const title = records.length ? "證照與學經歷" : "學經歷";
       $("#cert-title").textContent = title;
@@ -146,7 +150,10 @@
       card.append(cover, heading, element("p", "", project.description));
       $("#project-list").append(card);
     }
-    if ($("#project-list").children.length) reveal("#results", "[data-results-link]");
+    if (!$("#project-list").children.length) {
+      $("#project-list").append(element("p", "contact-body", "目前尚無公開的學員案例。想了解適合自己的訓練方式，歡迎聯絡 Toby。"));
+    }
+    reveal("#results", "[data-results-link]");
   }
 
   function channels() {
