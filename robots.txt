@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+# 綁定正式網域後，依 README 在此加入 Sitemap 的完整網址。
