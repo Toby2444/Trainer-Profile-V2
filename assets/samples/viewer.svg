@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 600" width="930" height="600">
+  <rect width="930" height="600" fill="#202020"/>
+  <defs>
+    <pattern id="line" patternUnits="userSpaceOnUse" width="10" height="10" patternTransform="rotate(24)">
+      <path stroke="#5a5a5a" stroke-width="3" d="M5 0V10"/>
+    </pattern>
+  </defs>
+  <path fill="url(#line)" d="M665 0H930V600H399Z"/>
+  <path fill="#202020" d="M800 0H820L554 600H534Z"/>
+  <rect x="30" y="30" width="870" height="540" stroke="#777" fill="none"/>
+  <g font-family="Arial, sans-serif" fill="#fafafa">
+    <text x="82" y="118" font-size="20" letter-spacing="5">PREVIEW</text>
+    <text x="78" y="334" font-size="78" font-weight="bold" letter-spacing="1">SAMPLE</text>
+    <path stroke="#eee" stroke-width="3" d="M84 475H135"/>
+    <text x="82" y="514" font-size="20" letter-spacing="4">IMAGE VIEWER</text>
+  </g>
+</svg>
