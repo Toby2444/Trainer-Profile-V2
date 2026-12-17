@@ -8,4 +8,15 @@
  * },
  */
 window.COACH.certificates = [
+  {
+    title: "體適能健身 C 級指導員證書",
+    issuer: "社團法人中華民國健身運動協會",
+    date: "2026-10-05",
+    description: "完成 16 小時研習，通過學科與術科考核。",
+    image: "assets/certificates/LvC.jpg",
+    thumb: "assets/certificates/LvC.jpg",
+    alt: "體適能健身 C 級指導員證書",
+    earned: true,
+    published: true
+  },
 ];
