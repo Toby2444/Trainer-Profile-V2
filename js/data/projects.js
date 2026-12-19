@@ -30,14 +30,14 @@ window.COACH.projects = [
       {
         "type": "image",
         "src": "assets/projects/student01/Ms.wang anklle train.png",
-        "alt": "腳踝活動度紀錄｜腳踝活動度訓練（一）",
-        "caption": "腳踝活動度訓練（一）"
+        "alt": "先放鬆小腿",
+        "caption": "先放鬆小腿"
       },
       {
         "type": "image",
         "src": "assets/projects/student01/Ms.wang ankle train 2.jpg",
-        "alt": "腳踝活動度紀錄｜腳踝活動度訓練（二）",
-        "caption": "腳踝活動度訓練（二）"
+        "alt": "透過適度重訓來改善腳踝活動度",
+        "caption": "透過適度重訓來改善腳踝活動度"
       },
       {
         "type": "image",
@@ -47,4 +47,32 @@ window.COACH.projects = [
       }
     ]
   },
+  {
+    "id": "student02",
+    "title": "肩關節活動度改善",
+    "description": "從 Y 字抬手動作，比較訓練前後的肩關節活動度。",
+    "cover": "assets/projects/student02/Y raise before.jpg",
+    "coverAlt": "肩關節活動度紀錄｜訓練前",
+    "published": true,
+    "media": [
+      {
+        "type": "image",
+        "src": "assets/projects/student02/Y raise before.jpg",
+        "alt": "肩關節活動度紀錄｜訓練前",
+        "caption": "訓練前"
+      },
+      {
+        "type": "image",
+        "src": "assets/projects/student02/Y raise train.png",
+        "alt": "肩關節活動度紀錄｜放鬆胸椎",
+        "caption": "了解到客戶工作需要久坐看電腦，判斷需要放鬆胸椎。"
+      },
+      {
+        "type": "image",
+        "src": "assets/projects/student02/Y raise after.jpg",
+        "alt": "肩關節活動度紀錄｜訓練後",
+        "caption": "訓練後"
+      }
+    ]
+  }
 ];
